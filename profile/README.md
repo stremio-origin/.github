@@ -17,9 +17,11 @@
 | [Samsung](https://github.com/stremio-origin/tizen) | Available |
 | [Android TV](https://github.com/stremio-origin/androidtv) | Available |
 | [Android phone and tablet](https://github.com/stremio-origin/android-phone) | Available |
-| iOS | In the works |
+| [iPhone and iPad](https://github.com/stremio-origin/ios) | Available |
+| Web app | In the works |
 | Windows | Planned |
 | macOS | Planned |
+| Linux | Planned |
 
 Each app has its own repository here, with its install guide and releases.
 
